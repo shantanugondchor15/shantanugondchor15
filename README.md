@@ -1,7 +1,7 @@
 # Hi there, I'm Shantanu Gondchor 👋
 
 🎓 **B.Tech Computer Science Student** at Vishwakarma Institute of Technology (VIT), Pune  
-💻 Focused on **Data Structures & Algorithms, Full-Stack Web Development, and AI/ML**  
+💻 Focused on **Data Structures & Algorithms, Full-Stack Web Development, and Database Systems**  
 🚀 Passionate about building practical software solutions, data-driven applications, and clean web interfaces  
 
 ---
