@@ -17,7 +17,6 @@
 ### 📌 Highlighted Projects
 
 #### 🌐 Web & Full-Stack Applications
-- **[Weather App](https://shantanugondchor34-dot.github.io/weather-app/):** Responsive real-time weather forecasting web app powered by live APIs and hosted on GitHub Pages.
 - **[Money Mitra](https://github.com/shantanugondchor34-dot/money-mitra):** Financial calculation and personal finance utility tool.
 - **[RecurrenceLab](https://github.com/shantanugondchor34-dot/recurrence-lab):** Interactive client-side laboratory for simulating recurrence relations, recursion trees, and generating functions built with React, Vite, and KaTeX.
 
