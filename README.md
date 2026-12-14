@@ -20,6 +20,7 @@
 - **[Money Mitra](https://github.com/shantanugondchor34-dot/money-mitra):** Financial calculation and personal finance utility tool.
 - **[RecurrenceLab](https://github.com/shantanugondchor34-dot/recurrence-lab):** Interactive client-side laboratory for simulating recurrence relations, recursion trees, and generating functions built with React, Vite, and KaTeX.
 - **[NeedNearby](https://github.com/shantanugondchor34-dot/NeedNearby):** Full-stack campus peer-to-peer resource-sharing platform built with React, Node.js, Express, MySQL, Socket.IO, and 14 custom data structures & algorithms.
+- **[CineLock](https://github.com/shantanugondchor34-dot/CineLock):** Movie ticketing system with pessimistic seat locking, deadlock prevention, 3NF MySQL 8.0 schema, and Python Flask.
 
 #### 🤖 AI, Data Science & Utilities
 - **Public Transport Demand Predictor:** Machine learning forecasting model analyzing transit schedules and weather patterns.
