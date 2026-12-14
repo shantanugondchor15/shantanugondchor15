@@ -28,7 +28,6 @@
 
 #### ⚙️ Core Programming & Systems
 - **Console Financial Calculator (C):** Command-line suite featuring SIP, EMI amortization, and compound interest calculators.
-- *(Add another C++/Java or hackathon project here)*
 
 ---
 
