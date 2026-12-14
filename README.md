@@ -34,6 +34,6 @@
 ---
 
 ### 📫 Connect With Me
-- **GitHub:** [@shantanugondchor34-dot](https://github.com/shantanugondchor34-dot)
+- **GitHub:** [@shantanugondchor15](https://github.com/shantanugondchor15)
 - **LinkedIn:** [Shantanu Gondchor](https://www.linkedin.com/in/shantanu-gondchor-45a664383/)
 - **LeetCode:** [Shantanu_15](https://leetcode.com/u/Shantanu_15/)
