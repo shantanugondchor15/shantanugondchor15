@@ -19,7 +19,7 @@
 #### 🌐 Web & Full-Stack Applications
 - **[Weather App](https://shantanugondchor34-dot.github.io/weather-app/):** Responsive real-time weather forecasting web app powered by live APIs and hosted on GitHub Pages.
 - **[Money Mitra](https://github.com/shantanugondchor34-dot/money-mitra):** Financial calculation and personal finance utility tool.
-- **VIT Clubs Web Portal:** Multi-page campus portal built with HTML, CSS, JavaScript, jQuery, and Bootstrap.
+- **[RecurrenceLab](https://github.com/shantanugondchor34-dot/recurrence-lab):** Interactive client-side laboratory for simulating recurrence relations, recursion trees, and generating functions built with React, Vite, and KaTeX.
 
 #### 🤖 AI, Data Science & Utilities
 - **Public Transport Demand Predictor:** Machine learning forecasting model analyzing transit schedules and weather patterns.
