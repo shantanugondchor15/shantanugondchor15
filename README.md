@@ -28,7 +28,7 @@
 ---
 
 ### 📊 Problem Solving & Competitions
-- Actively solving Data Structures & Algorithms problems in **C++** and **Java** on LeetCode.
+- Actively solving Data Structures & Algorithms problems in **C++** on LeetCode.
 - Participant in technical hackathons and coding competitions.
 
 ---
