@@ -17,10 +17,10 @@
 ### 📌 Highlighted Projects
 
 #### 🌐 Web & Full-Stack Applications
-- **[Money Mitra](https://github.com/shantanugondchor34-dot/money-mitra):** Financial calculation and personal finance utility tool.
-- **[RecurrenceLab](https://github.com/shantanugondchor34-dot/recurrence-lab):** Interactive client-side laboratory for simulating recurrence relations, recursion trees, and generating functions built with React, Vite, and KaTeX.
-- **[NeedNearby](https://github.com/shantanugondchor34-dot/NeedNearby):** Full-stack campus peer-to-peer resource-sharing platform built with React, Node.js, Express, MySQL, Socket.IO, and 14 custom data structures & algorithms.
-- **[CineLock](https://github.com/shantanugondchor34-dot/CineLock):** Movie ticketing system with pessimistic seat locking, deadlock prevention, 3NF MySQL 8.0 schema, and Python Flask.
+- **[Money Mitra](https://github.com/shantanugondchor15/money-mitra):** Financial calculation and personal finance utility tool.
+- **[RecurrenceLab](https://github.com/shantanugondchor15/recurrence-lab):** Interactive client-side laboratory for simulating recurrence relations, recursion trees, and generating functions built with React, Vite, and KaTeX.
+- **[NeedNearby](https://github.com/shantanugondchor15/NeedNearby):** Full-stack campus peer-to-peer resource-sharing platform built with React, Node.js, Express, MySQL, Socket.IO, and 14 custom data structures & algorithms.
+- **[CineLock](https://github.com/shantanugondchor15/CineLock):** Movie ticketing system with pessimistic seat locking, deadlock prevention, 3NF MySQL 8.0 schema, and Python Flask.
 
 #### ⚙️ Core Programming & Systems
 - **Console Financial Calculator (C):** Command-line suite featuring SIP, EMI amortization, and compound interest calculators.
